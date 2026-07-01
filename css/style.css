@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+    margin: 0 auto;
+    font-size: 1rem;
+}
+body {
+    /* https://grabient.com/HQNgrAnANKk+1hgIwCYZgAxg5g7DACzIHCFgAcMAzHjsqMslKsKvlA5qmEA */
+
+    background: linear-gradient(
+        90deg,
+        #44caff 0%,
+        #718dff 16.667%,
+        #a856f4 33.333%,
+        #df32c6 50%,
+        #ff2894 66.667%,
+        #ff3b64 83.333%,
+        #ff663f 100%
+    );
+}
+
+.main {
+    background-color: white;
+    margin: 10px auto;
+    padding: 30px 0;
+    max-width: 1000px;
+    min-height: 100px;
+    border-radius: 10px;
+}
+
+.container {
+    display: flex;
+    gap: 15px;
+    width: 700px;
+    margin-left: 150px;
+}
+
+.infor {
+    border-radius: 20px;
+    text-align: center;
+    /* https://grabient.com/HQFgjGA0oBw5ZgAYQkgWicAzCArNNgGzybBhLYZZ4BMA7NcHVGdnktBVcnvOUXpA?angle=45 */
+
+    background: linear-gradient(45deg, #23d4fd 0%, #3a98f0 50%, #b721ff 100%);
+}
+
+.infor h1 {
+    font-size: 20px;
+    color: white;
+    padding: 20px 0;
+}
+
+.price {
+    color: white;
+    font-weight: 900;
+    font-size: 30px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.box {
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+    transition: box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+    position: relative;
+    overflow: visible;
+}
+
+.box:nth-child(2)::before {
+    content: "Popular";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ff663f;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.box:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-8px);
+}
+
+.basic {
+    border: 1px solid gray;
+    width: 33.33%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.pro {
+    border: 1px solid gray;
+    width: 33.33%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.premium {
+    border: 1px solid gray;
+    width: 33.33%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.content {
+    text-align: left;
+    color: white;
+    line-height: 1.5;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.content p {
+    padding: 7px 15px;
+}
+
+.content p::before {
+    content: "✅";
+    margin-right: 10px;
+    color: green;
+}
+
+.buy {
+    border-radius: 10px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    margin: 30px 20px 15px;
+    height: 40px;
+    width: 100px;
+    font-size: 12px;
+}
+
+.buy:hover {
+    background-color: #6470f5;
+    color: white;
+}
+
+.buy:active {
+    font-size: 10px;
+}
